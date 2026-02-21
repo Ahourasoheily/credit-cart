@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>credit-cart</title>
+  </head>
+  <body class="bg-[#f5f5f5] flex justify-center items-center h-screen ">
+   <main class="w-[420px] h-[500px] bg-[white]  flex flex-col p-7 gap-[20px]">
+    <div>Payment Details</P></div>
+    <div>
+      <P> card number</P>
+      <input class="w-[320px] h-[46px] border rounded-[10px] flex p-4" placeholder="1234 5678 8901 1234 ">
+    </div>
+    <div class="flex">
+      <P>Expiry Date
+</P>
+      <p>CVV</p>
+    </div>
+    <div class="flex gap-2.5">
+      <input class="border w-[164px] h-[45px] rounded-[10px] flex p-4" placeholder="MM \ YY">
+      <input class="border  w-[164px] h-[45px] rounded-[10px] flex p-4" placeholder="123">
+    </div>
+    <p>Cardholder Name
+</p>
+<div>
+  <input class="border w-[320px] h-[46px] rounded-[10px] flex p-4" placeholder="John doe">
+</div>
+<button class="w-[340px] h-[47px] bg-[#1A1A1A] flex justify-center items-center text-[white] rounded-[10px]">
+ Pay now
+</button>
+   </main>
+   
+    <div class="w-[320px] h-[280px] bg-[white]  flex-col p-[10px] gap-[20px] rounded-[10px] items-center fixed hidden">
+    <div class="bg-[#22c55e] w-[60px] h-[60px] rounded-[100px] flex justify-center items-center text-2xl text-[white]">✓</div>
+    <p>Payment Successul!</p>
+    <p class="text-[#6666]">Your payment has been processed</p>
+    <button class="w-[118px] h-[43px] bg-[black] text-[white] flex justify-center items-center rounded-[10px]">
+      Done
+    </button>
+   </div>
+   
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
